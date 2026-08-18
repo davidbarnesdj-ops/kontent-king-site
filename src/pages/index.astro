@@ -1,0 +1,155 @@
+---
+const downloadUrl = 'https://drive.google.com/file/d/1RjFsHcofg5cRSaQIpgn49KECbrl7R1Lu/view?usp=drive_link';
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const iconUrl = `${base}images/kontent-king-icon.png`;
+const chatScreenshotUrl = `${base}images/kontent-king-kk-chat.png`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontent King — Edit like you mean it.</title>
+    <meta name="description" content="Kontent King is the desktop video editor for fast, polished creator content — with a full timeline, pro effects, captions, voiceovers, and an AI editing copilot." />
+    <link rel="canonical" href={Astro.url.origin + Astro.url.pathname} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kontent King — Edit like you mean it." />
+    <meta property="og:description" content="A full desktop video studio for creators who move fast." />
+    <link rel="icon" type="image/png" href={iconUrl} />
+  </head>
+  <body style={`--kk-chat-screenshot: url("${chatScreenshotUrl}")`}>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="kk-nav">
+      <a class="kk-brand" href={base} aria-label="Kontent King home">
+        <img src={iconUrl} alt="" width="48" height="48" />
+        <span>KONTENT <b>KING</b></span>
+      </a>
+      <nav aria-label="Kontent King navigation">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href={`${base}guide`}>Guide</a>
+      </nav>
+      <a class="nav-download" href={downloadUrl} target="_blank" rel="noreferrer">Download beta <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-orb orb-one" aria-hidden="true"></div>
+        <div class="hero-orb orb-two" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i> THE CHAT THAT ACTUALLY EDITS</p>
+          <h1>Say it.<br /><span>KK builds it.</span></h1>
+          <p class="hero-lede">KK is not a chatbot bolted onto an editor. It reads the live project, plans the work, and creates real editable layers on your timeline.</p>
+          <div class="hero-actions">
+            <a class="button primary" href={downloadUrl} target="_blank" rel="noreferrer">Download for Mac <span>↓</span></a>
+            <a class="button ghost" href="#kk-chat">Why KK is different <span>→</span></a>
+          </div>
+          <p class="beta-note">macOS · Apple Silicon · Private beta <b>01</b></p>
+        </div>
+
+        <figure class="editor-window">
+          <img src={chatScreenshotUrl} alt="The actual KK chat drawer open inside Kontent King alongside the media library, preview monitor, and multi-track timeline." />
+          <figcaption><span>KK LIVES IN THE EDITOR</span><b>Describe the edit. KK builds layers.</b></figcaption>
+        </figure>
+      </section>
+
+      <section class="statement" id="kk-chat">
+        <p class="section-label">01 — THE OPERATING LAYER FOR YOUR EDIT</p>
+        <h2>Your timeline has a new<br /><em>creative director.</em></h2>
+        <p>Tell KK the outcome you want. It can inspect the cut, make a plan, and execute the work in the same project you can keep refining by hand.</p>
+      </section>
+
+      <section class="kk-flow" aria-label="How KK turns a prompt into an edit">
+        <article><span>01</span><h3>Understands<br />the project.</h3><p>KK can inspect your timeline, selection, markers, numbered media library, and preview frame before it reaches for a tool.</p></article>
+        <article><span>02</span><h3>Plans the<br />real work.</h3><p>For bigger ideas, KK drafts an editable creator pass so you can review the actions before they run.</p></article>
+        <article><span>03</span><h3>Builds editable<br />layers.</h3><p>Captions, shapes, overlays, timing, transitions, TTS, and keyframes land as real timeline elements—not a flattened AI export.</p></article>
+        <article><span>04</span><h3>Checks what<br />it made.</h3><p>KK can inspect a rendered frame for safe area, legibility, contrast, hierarchy, and CTA visibility—then correct the issues.</p></article>
+      </section>
+
+      <section class="features" id="features">
+        <div class="features-intro"><p class="section-label">02 — THE FULL CREATOR TOOLKIT</p><p>Built for the way modern content actually gets made: fast passes, bold revisions, and details that still feel intentional.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-card--wide"><div class="feature-number">01</div><div class="feature-art kk-interface-art"></div><h3>Tell KK what the<br />edit needs to do.</h3><p>“Tighten the first 20 seconds.” “Turn pictures 1–5 into a collage.” “Add crossfades.” KK translates the ask into purposeful timeline actions instead of handing you a tutorial.</p><ul><li>89 real editing capabilities</li><li>Multi-step agent loop</li><li>Works from live project context</li></ul></article>
+          <article class="feature-card"><div class="feature-number">02</div><div class="feature-art transition-art"><span></span><span></span><span></span><b>↔</b></div><h3>It remembers your taste.</h3><p>Save how you like captions, colors, pacing, voice, CTA habits, and crossfades. KK treats those as standing creative instructions—not notes it forgets next time.</p><ul><li>Persistent creator memory</li><li>Executable preferences</li></ul></article>
+          <article class="feature-card"><div class="feature-number">03</div><div class="feature-art fx-art"><b>REAL</b><i></i><i></i><i></i></div><h3>Everything stays editable.</h3><p>KK creates native clips, text, shapes, overlays, transitions, keyframes, and audio on the timeline. You retain the control to tune every single decision.</p><ul><li>Native timeline layers</li><li>No black-box video output</li></ul></article>
+          <article class="feature-card"><div class="feature-number">04</div><div class="feature-art text-art"><strong>LOOK.<br /><em>CHECK.</em><br />REFINE.</strong><small>FRAME CRITIQUE / 04</small></div><h3>It checks the frame.</h3><p>KK can render and critique the frame for safe areas, minimum type size, contrast, visual density, overlap, and CTA presence—then make a corrective pass.</p><ul><li>Render-aware critique</li><li>Up to three correction passes</li></ul></article>
+          <article class="feature-card"><div class="feature-number">05</div><div class="feature-art audio-art"><span class="wave one"></span><span class="wave two"></span><span class="wave three"></span><span class="wave four"></span><b>DO</b></div><h3>One chat. The whole suite.</h3><p>KK can operate timeline edits, transitions, captions, TTS voiceovers, audio leveling, motion, collages, overlays, graphic design, effects, and export actions.</p><ul><li>Video, audio &amp; graphics</li><li>Motion, captions &amp; TTS</li></ul></article>
+          <article class="feature-card feature-card--ai"><div class="feature-number">06</div><div class="feature-art bot-art"><img src={iconUrl} alt="" /><div class="bot-line">“Shift all clips over, then give it a clean hook.”</div></div><h3>Big moves. One undo.</h3><p>KK can group a multi-action creator pass into one history transaction—so a major change can be reviewed, approved, and reversed in a single sweep.</p><ul><li>Approval-aware execution</li><li>Batch changes, one undo</li></ul></article>
+        </div>
+      </section>
+
+      <section class="workflow" id="workflow">
+        <div class="workflow-heading"><p class="section-label">03 — FROM FOOTAGE TO FINISHED</p><h2>Your best edit is<br /><em>already in there.</em></h2></div>
+        <div class="workflow-steps">
+          <article><span>01</span><h3>Bring it in.</h3><p>Import your footage, music, images, and brand assets into an organized working project.</p></article>
+          <article><span>02</span><h3>Shape the story.</h3><p>Build the beat with a responsive multi-track timeline and all the edit tools you need.</p></article>
+          <article><span>03</span><h3>Make it unmistakable.</h3><p>Layer in your transitions, effects, typography, captions, color, and sound design.</p></article>
+          <article><span>04</span><h3>Send it out.</h3><p>Preview with confidence, export your final, and get back to the next idea while it’s still hot.</p></article>
+        </div>
+      </section>
+
+      <section class="made-for" id="made-for">
+        <div><p class="section-label">04 — DESIGNED FOR THE DOERS</p><h2>Less clicking.<br /><em>More creating.</em></h2></div>
+        <div class="made-for-copy"><p>Kontent King is for the artist who wants the power of a full edit suite with the pace of a creative conversation.</p><div class="creator-tags"><span>CREATORS</span><span>ARTISTS</span><span>BRANDS</span><span>PODCASTERS</span><span>VIDEOGRAPHERS</span><span>STORYTELLERS</span></div><a class="text-cta" href={downloadUrl} target="_blank" rel="noreferrer">Get the private beta <span>↗</span></a></div>
+      </section>
+
+      <section class="final-cta">
+        <div class="final-noise" aria-hidden="true"></div>
+        <img src={iconUrl} alt="" />
+        <p class="eyebrow">YOUR NEXT EDIT STARTS HERE</p>
+        <h2>Make it <em>king.</em></h2>
+        <p>Download Kontent King and take your ideas all the way to finished.</p>
+        <a class="button primary" href={downloadUrl} target="_blank" rel="noreferrer">Download for Mac <span>↓</span></a>
+        <a class="guide-cta" href={`${base}guide`}>Capabilities &amp; getting started <span>→</span></a>
+        <small>Private beta · Apple Silicon Macs</small>
+      </section>
+    </main>
+
+    <footer><a class="kk-brand" href={base}><img src={iconUrl} alt="" width="32" height="32" /><span>KONTENT <b>KING</b></span></a><p>Built for the next great story.</p><a href="https://github.com/davidbarnesdj-ops/kontent-king-site" class="dj-link">GitHub ↗</a></footer>
+  </body>
+</html>
+
+<style>
+  :global(*) { box-sizing: border-box; }
+  :global(html) { scroll-behavior: smooth; background: #0b0b13; }
+  :global(body) { margin: 0; color: #f6f4ff; background: #0b0b13; font-family: 'Manrope', sans-serif; }
+  :global(a) { color: inherit; text-decoration: none; }
+  .skip-link { position: fixed; top: -4rem; left: 1rem; z-index: 100; padding: .8rem 1rem; background: #fff; color: #111; font-weight: 800; }.skip-link:focus { top: 1rem; }
+  .kk-nav { position: absolute; z-index: 10; top: 0; right: 0; left: 0; width: min(1380px, calc(100% - 48px)); height: 112px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+  .kk-brand { display: inline-flex; align-items: center; gap: .9rem; font: 900 1.13rem/1 Arial, Helvetica, sans-serif; letter-spacing: -.055em; }.kk-brand img { width: 74px; height: 74px; border-radius: 18px; box-shadow: 0 12px 28px rgba(116,80,255,.55); }.kk-brand b { color: #a69bff; }
+  .kk-nav nav { display: flex; gap: clamp(1.1rem, 3vw, 3.25rem); margin-left: auto; color: rgba(255,255,255,.72); font: 500 .68rem 'DM Mono', monospace; letter-spacing: .09em; text-transform: uppercase; }.kk-nav nav a { transition: color .2s; }.kk-nav nav a:hover { color: white; }
+  .nav-download { padding: .78rem 1rem; border: 1px solid rgba(255,255,255,.5); border-radius: 8px; font: 700 .66rem 'DM Mono', monospace; letter-spacing: .06em; text-transform: uppercase; transition: background .2s, color .2s; }.nav-download:hover { color: #11111b; background: #fff; }.nav-download span { margin-left: .35rem; font-size: 1rem; }
+  .hero { position: relative; isolation: isolate; min-height: 880px; overflow: hidden; display: grid; align-items: center; padding: 144px max(24px, calc((100% - 1280px)/2)) 90px; background: radial-gradient(circle at 81% 37%, rgba(103,70,255,.49), transparent 21%), radial-gradient(circle at 64% 85%, rgba(240,58,177,.2), transparent 24%), #0d0d18; }.hero-grid { position: absolute; z-index: -2; inset: 0; opacity: .27; background-image: linear-gradient(rgba(172,164,255,.2) 1px, transparent 1px), linear-gradient(90deg, rgba(172,164,255,.2) 1px, transparent 1px); background-size: 54px 54px; mask-image: linear-gradient(to bottom, #000 0%, transparent 76%); }.hero::after { position: absolute; z-index: -1; inset: auto 0 0; height: 220px; background: linear-gradient(transparent, #0b0b13); content: ''; }.hero-orb { position: absolute; z-index: -1; border-radius: 50%; filter: blur(3px); }.orb-one { top: 125px; right: -100px; width: 410px; aspect-ratio: 1; border: 1px solid rgba(209,202,255,.24); box-shadow: inset 0 0 70px rgba(255,255,255,.06), 0 0 90px rgba(111,83,255,.25); }.orb-two { right: 31%; bottom: 40px; width: 250px; aspect-ratio: 1; border: 1px solid rgba(255,96,211,.2); }
+  .hero-copy { width: min(550px, 100%); padding-bottom: 60px; }.eyebrow, .section-label { margin: 0; font: 500 .64rem 'DM Mono', monospace; letter-spacing: .14em; text-transform: uppercase; }.eyebrow { color: #bfb7ff; }.eyebrow i { display: inline-block; width: 24px; height: 1px; margin: 0 .6rem .2rem 0; background: currentColor; }.hero h1 { margin: 1.25rem 0 1.5rem; font: 900 clamp(3.65rem, 5.8vw, 6rem)/.87 Arial, Helvetica, sans-serif; letter-spacing: -.075em; }.hero h1 span { color: #a89dff; text-shadow: 0 0 45px rgba(137,118,255,.34); }.hero-lede { max-width: 470px; margin: 0; color: rgba(246,244,255,.75); font-size: 1.03rem; line-height: 1.75; }.hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.2rem; }.button { display: inline-flex; align-items: center; justify-content: center; gap: 1.2rem; padding: 1rem 1.25rem; border-radius: 8px; font: 700 .68rem 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; transition: transform .2s, box-shadow .2s, background .2s; }.button:hover { transform: translateY(-3px); }.primary { color: #11101a; background: #b8abff; box-shadow: 0 12px 28px rgba(124,102,255,.3); }.primary:hover { background: #fff; box-shadow: 0 16px 35px rgba(175,161,255,.44); }.ghost { border: 1px solid rgba(255,255,255,.32); color: white; }.ghost:hover { background: rgba(255,255,255,.08); }.beta-note { margin: 2.3rem 0 0; color: rgba(255,255,255,.45); font: .59rem 'DM Mono', monospace; letter-spacing: .1em; text-transform: uppercase; }.beta-note b { margin-left: .7rem; color: #a89dff; }
+  .editor-window { position: absolute; right: max(0px, calc((100vw - 1370px)/2)); top: 184px; width: min(57vw, 820px); min-width: 610px; margin: 0; overflow: hidden; padding: 9px; border: 1px solid rgba(207,200,255,.24); border-radius: 15px; background: #171624; box-shadow: 0 35px 100px rgba(0,0,0,.56), 0 0 70px rgba(105,78,255,.2); transform: perspective(1600px) rotateY(-6deg) rotateX(1.5deg); transform-origin: right center; }.editor-window img { display: block; width: 100%; border-radius: 8px; }.editor-window figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 11px 5px 2px; color: #b6b1ce; font-size: .61rem; }.editor-window figcaption span { color: #a89dff; font: .48rem 'DM Mono', monospace; letter-spacing: .09em; }.editor-window figcaption b { color: #ddd9ec; font-weight: 700; }
+  .statement { width: min(1180px, calc(100% - 48px)); margin: auto; padding: 150px 0 136px; display: grid; grid-template-columns: 1.35fr .65fr; gap: 3rem; align-items: end; }.section-label { color: #9188d7; }.statement .section-label { grid-column: 1 / -1; }.statement h2, .workflow h2, .made-for h2, .final-cta h2 { margin: 0; font: 700 clamp(3.3rem, 6.4vw, 6.5rem)/.9 'Space Grotesk', sans-serif; letter-spacing: -.085em; }.statement h2 em, .workflow h2 em, .made-for h2 em, .final-cta h2 em { color: #a69bff; font-style: normal; }.statement > p:last-child { max-width: 360px; margin: 0 0 .45rem; color: #aaa8ba; font-size: .96rem; line-height: 1.8; }
+  .features { padding: 0 max(24px, calc((100% - 1280px)/2)) 150px; }.features-intro { display: flex; justify-content: space-between; gap: 2rem; margin-bottom: 35px; }.features-intro > p:last-child { max-width: 430px; margin: 0; color: #9e9bab; font-size: .84rem; line-height: 1.75; }.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; border: 1px solid rgba(255,255,255,.11); background: rgba(255,255,255,.11); }.feature-card { min-height: 490px; padding: 25px; overflow: hidden; background: #151521; }.feature-card--wide { grid-column: span 2; background: linear-gradient(135deg, #1c1930, #151521 58%); }.feature-card--ai { background: linear-gradient(135deg, #17142b, #221738); }.feature-number { color: #9e95d5; font: .56rem 'DM Mono', monospace; }.feature-art { position: relative; height: 165px; margin: 20px 0 28px; overflow: hidden; border-radius: 9px; background: #242136; }.feature-card h3 { margin: 0 0 .85rem; font: 700 clamp(1.7rem, 2.5vw, 2.4rem)/.98 'Space Grotesk', sans-serif; letter-spacing: -.065em; }.feature-card p { max-width: 500px; margin: 0; color: #aba8bc; font-size: .8rem; line-height: 1.7; }.feature-card ul { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin: 1.25rem 0 0; padding: 0; color: #d8d4ed; font: .53rem 'DM Mono', monospace; letter-spacing: .04em; list-style: none; }.feature-card li::before { margin-right: .3rem; color: #ad9dff; content: '✦'; }.timeline-art { background: linear-gradient(120deg, #242342, #171725); }.time-ruler { position: absolute; inset: 15px 20px auto; height: 17px; border-top: 1px solid rgba(255,255,255,.25); background: repeating-linear-gradient(90deg, transparent 0 38px, rgba(255,255,255,.25) 39px 40px); }.mini-track { position: absolute; left: 22px; right: 24px; height: 31px; border-radius: 4px; }.mini-track.one { top: 53px; background: repeating-linear-gradient(125deg, rgba(255,255,255,.16) 0 24px, transparent 25px 30px), #6c59d4; }.mini-track.two { top: 91px; width: 64%; background: #df7dc2; }.mini-track.three { top: 128px; width: 83%; background: #3e8fbd; }.scrubber { position: absolute; z-index: 1; top: 13px; bottom: 0; left: 56%; width: 2px; background: #f6cdff; box-shadow: 0 0 10px #df78c9; }.transition-art { display: grid; place-items: center; background: linear-gradient(100deg, #c967aa, #2d275c); }.transition-art span { position: absolute; width: 140px; height: 140px; border: 1px solid rgba(255,255,255,.44); transform: rotate(45deg); }.transition-art span:nth-child(2) { width: 92px; height: 92px; }.transition-art span:nth-child(3) { width: 44px; height: 44px; }.transition-art b { z-index: 1; font: 2rem 'Space Grotesk', sans-serif; }.fx-art { display: grid; place-items: center; background: linear-gradient(125deg, #1a3a51, #35204a); }.fx-art b { z-index: 2; font: 700 4rem/.8 'Space Grotesk', sans-serif; letter-spacing: -.12em; color: #fff; mix-blend-mode: screen; }.fx-art i { position: absolute; width: 180px; height: 34px; border: 2px solid #86dbff; transform: rotate(-18deg) skewX(-20deg); box-shadow: 0 0 20px #7e5bff; }.fx-art i:nth-of-type(2) { border-color: #ff87d4; transform: rotate(21deg) skewX(20deg); }.fx-art i:nth-of-type(3) { width: 70px; border-color: #d9ff79; transform: rotate(90deg); }.text-art { display: flex; flex-direction: column; justify-content: center; padding: 20px; background: #ece4d9; color: #16151f; }.text-art strong { font: 700 2.45rem/.78 'Space Grotesk', sans-serif; letter-spacing: -.1em; }.text-art em { color: #7b57ec; font-style: normal; }.text-art small { position: absolute; right: 15px; bottom: 13px; font: .43rem 'DM Mono', monospace; letter-spacing: .1em; }.audio-art { display: flex; align-items: center; gap: 6px; padding: 0 25px; background: linear-gradient(120deg, #532349, #251b38); }.wave { width: 16px; border-radius: 50px; background: #fa9cd5; box-shadow: 0 0 10px rgba(255,145,209,.7); }.wave.one { height: 48px; }.wave.two { height: 109px; }.wave.three { height: 77px; }.wave.four { height: 125px; }.audio-art b { margin-left: auto; color: #f6d5e9; font: 700 1.6rem 'Space Grotesk', sans-serif; letter-spacing: -.08em; transform: rotate(-90deg); }.bot-art { display: flex; align-items: center; gap: 14px; padding: 20px; background: radial-gradient(circle at 25% 70%, rgba(186,164,255,.8), transparent 30%), #2b2351; }.bot-art img { width: 75px; height: 75px; border-radius: 19px; filter: drop-shadow(0 8px 15px rgba(10,5,35,.5)); }.bot-line { max-width: 130px; padding: 10px; border-radius: 9px 9px 9px 2px; color: #ece9ff; background: rgba(11,8,29,.53); font-size: .68rem; line-height: 1.4; }
+  .workflow { padding: 132px max(24px, calc((100% - 1280px)/2)); background: #eae8f4; color: #1b1927; }.workflow-heading { display: flex; justify-content: space-between; align-items: end; gap: 2rem; }.workflow .section-label { color: #6d5aa9; }.workflow h2 { max-width: 680px; margin-top: .95rem; }.workflow h2 em { color: #7153d8; }.workflow-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 76px; background: rgba(25,22,43,.16); }.workflow-steps article { min-height: 260px; padding: 24px; background: #eae8f4; }.workflow-steps span { color: #765de2; font: .6rem 'DM Mono', monospace; }.workflow-steps h3 { margin: 4.8rem 0 .7rem; font: 700 1.65rem 'Space Grotesk', sans-serif; letter-spacing: -.06em; }.workflow-steps p { margin: 0; color: #5b5966; font-size: .77rem; line-height: 1.7; }
+  .made-for { width: min(1180px, calc(100% - 48px)); margin: auto; padding: 145px 0; display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(2rem, 8vw, 10rem); }.made-for h2 { margin-top: 1rem; }.made-for-copy { align-self: end; }.made-for-copy > p { max-width: 440px; margin: 0 0 2rem; color: #b1aebb; font-size: 1.05rem; line-height: 1.78; }.creator-tags { display: flex; flex-wrap: wrap; gap: 8px; }.creator-tags span { padding: .55rem .64rem; border: 1px solid rgba(255,255,255,.22); border-radius: 50px; color: #d9d5e8; font: .53rem 'DM Mono', monospace; letter-spacing: .08em; }.text-cta { display: inline-flex; gap: .7rem; margin-top: 2.6rem; padding-bottom: .45rem; border-bottom: 1px solid #aaa1ff; color: #c3baff; font: 700 .67rem 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }.text-cta span { font-size: 1rem; line-height: .5; }
+  .final-cta { position: relative; overflow: hidden; display: grid; place-items: center; min-height: 650px; padding: 80px 24px; text-align: center; background: radial-gradient(circle at 50% 35%, #6451bd 0%, #2d255a 30%, #11111c 70%); }.final-noise { position: absolute; inset: 0; opacity: .22; background-image: linear-gradient(45deg, transparent 48%, rgba(255,255,255,.15) 49%, transparent 51%), linear-gradient(-45deg, transparent 48%, rgba(255,255,255,.1) 49%, transparent 51%); background-size: 12px 12px; mask-image: radial-gradient(circle, #000, transparent 65%); }.final-cta > img { position: relative; width: 78px; height: 78px; margin-bottom: 1.6rem; border-radius: 22px; box-shadow: 0 20px 40px rgba(8,3,41,.45); }.final-cta .eyebrow { position: relative; color: #ddd8ff; }.final-cta h2 { position: relative; margin: .9rem 0 1rem; font-size: clamp(4.5rem, 9vw, 8.6rem); }.final-cta h2 em { color: #ffc7ea; }.final-cta > p:not(.eyebrow) { position: relative; max-width: 420px; margin: 0 0 2rem; color: rgba(255,255,255,.74); font-size: .93rem; line-height: 1.7; }.final-cta .button { position: relative; }.final-cta small { position: relative; margin-top: 1rem; color: rgba(255,255,255,.5); font: .55rem 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
+  footer { width: min(1280px, calc(100% - 48px)); min-height: 118px; margin: auto; display: flex; align-items: center; gap: 1rem; color: #9692a4; border-top: 1px solid rgba(255,255,255,.14); }.kk-brand img { width: 32px; height: 32px; border-radius: 9px; }.kk-brand span { color: #f0eef8; font-size: .79rem; }.kk-brand b { color: #aca1ff; } footer p { margin: 0 auto; font: .56rem 'DM Mono', monospace; letter-spacing: .06em; }.dj-link { font: .57rem 'DM Mono', monospace; letter-spacing: .06em; text-transform: uppercase; }
+  @media (max-width: 1020px) { .editor-window { position: relative; top: auto; right: auto; width: min(820px, 100%); min-width: 0; margin: 1.5rem auto 0; transform: none; }.hero { display: block; min-height: auto; padding-top: 140px; }.hero-copy { padding-bottom: 0; }.statement { padding-block: 110px; }.feature-grid { grid-template-columns: repeat(2, 1fr); }.feature-card--wide { grid-column: span 2; }.workflow-steps { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 680px) { .kk-nav { width: calc(100% - 32px); height: 74px; }.kk-brand img { width: 35px; height: 35px; border-radius: 10px; }.kk-nav nav { display: none; }.nav-download { margin-left: auto; padding: .63rem .68rem; font-size: .54rem; }.hero { padding: 123px 20px 65px; }.hero h1 { font-size: clamp(3.85rem, 17vw, 5.5rem); }.hero-lede { font-size: .92rem; }.hero-actions .button { width: 100%; }.editor-shell { grid-template-columns: 35px minmax(0, 1fr); }.ai-drawer { display: none; }.editor-shell aside { gap: 16px; padding: 16px 8px; font-size: 13px; }.preview-frame { height: 200px; }.timeline { height: 138px; }.statement, .made-for { width: calc(100% - 40px); grid-template-columns: 1fr; gap: 1.7rem; padding-block: 82px; }.statement .section-label { grid-column: auto; }.statement h2, .workflow h2, .made-for h2 { font-size: clamp(3rem, 13vw, 4.7rem); }.features { padding: 0 20px 82px; }.features-intro { display: block; }.features-intro > p:last-child { margin-top: 1rem; }.feature-grid { grid-template-columns: 1fr; }.feature-card, .feature-card--wide { grid-column: auto; min-height: auto; }.workflow { padding: 82px 20px; }.workflow-heading { display: block; }.workflow-steps { grid-template-columns: 1fr; margin-top: 45px; }.workflow-steps article { min-height: 215px; }.workflow-steps h3 { margin-top: 3.2rem; }.made-for-copy { align-self: start; }.final-cta { min-height: 550px; }.final-cta h2 { font-size: clamp(4rem, 18vw, 6rem); } footer { width: calc(100% - 40px); min-height: 150px; flex-wrap: wrap; padding: 1.5rem 0; }.dj-link { width: 100%; } footer p { margin-left: auto; } }
+
+  .kk-flow { width: min(1280px, calc(100% - 48px)); margin: 0 auto 150px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; border: 1px solid rgba(255,255,255,.13); background: rgba(255,255,255,.13); }
+  .kk-flow article { min-height: 274px; padding: 25px; background: #14131f; }.kk-flow span { color: #a89dff; font: .56rem 'DM Mono', monospace; }.kk-flow h3 { margin: 4.3rem 0 .8rem; font: 800 1.55rem/.94 Arial, Helvetica, sans-serif; letter-spacing: -.06em; }.kk-flow p { margin: 0; color: #aaa6b8; font-size: .77rem; line-height: 1.7; }
+  .kk-interface-art { background: var(--kk-chat-screenshot) center 48% / cover no-repeat; border: 1px solid rgba(202,195,255,.25); }.kk-interface-art::after { position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, rgba(14,12,26,.55)); content: ''; }
+
+  /* Keep the type practical and editorial—not a generic AI-product display face. */
+  .statement h2, .workflow h2, .made-for h2, .final-cta h2, .feature-card h3, .transition-art b, .fx-art b, .text-art strong, .audio-art b, .workflow-steps h3 { font-family: Arial, Helvetica, sans-serif; font-weight: 800; }
+  footer .kk-brand img { width: 42px; height: 42px; border-radius: 11px; }
+  .kk-nav { height: 142px; }
+  .kk-nav .kk-brand { min-height: 108px; gap: 1.15rem; }
+  .kk-nav .kk-brand img { width: 108px; height: 108px; border-radius: 25px; }
+  .kk-nav .kk-brand span { display: flex; align-items: center; min-height: 96px; font-size: 2rem; letter-spacing: -.075em; }
+  .guide-cta { position: relative; margin-top: 1.2rem; color: #eeeaff; font: 700 .62rem 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }.guide-cta span { margin-left: .45rem; color: #b8abff; font-size: .9rem; }
+  .hero { padding-top: 180px; }
+  @media (max-width: 1020px) { .kk-flow { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 680px) { .kk-nav { height: 122px; }.kk-nav .kk-brand { min-height: 96px; gap: .8rem; }.kk-nav .kk-brand img { width: 96px; height: 96px; border-radius: 22px; }.kk-nav .kk-brand span { min-height: 82px; font-size: 1.45rem; }.hero { padding-top: 160px; }.hero h1 { font-size: clamp(3.3rem, 14vw, 4.6rem); } .editor-window { min-width: 0; width: 100%; padding: 5px; transform: none; } .editor-window figcaption { display: block; padding: 9px 5px 4px; } .editor-window figcaption b { display: block; margin-top: 4px; font-size: .58rem; } .kk-flow { width: calc(100% - 40px); grid-template-columns: 1fr; margin-bottom: 82px; }.kk-flow article { min-height: 205px; }.kk-flow h3 { margin-top: 2.7rem; } }
+</style>
